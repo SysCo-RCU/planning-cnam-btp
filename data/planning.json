@@ -1,7 +1,7 @@
 {
   "source": "Cnam Grand Est",
-  "updatedAt": "2026-11-30T09:43:52.492Z",
-  "lastChangeAt": "2026-11-30T09:43:52.492Z",
+  "updatedAt": "2026-12-01T05:09:18.089Z",
+  "lastChangeAt": "2026-12-01T05:09:18.089Z",
   "windowStart": "2026-11-30",
   "windowEnd": "2027-04-18",
   "events": [
@@ -237,10 +237,10 @@
       "sessions": 57
     },
     {
-      "id": "2026-12-04T09:00|USBA10|THERMIQUE",
+      "id": "2026-12-04T13:30|USBA10|THERMIQUE",
       "date": "2026-12-04",
-      "start": "09:00",
-      "end": "11:00",
+      "start": "13:30",
+      "end": "15:30",
       "code": "USBA10",
       "title": "THERMIQUE",
       "type": "Examen",
