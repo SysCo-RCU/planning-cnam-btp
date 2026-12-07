@@ -1,7 +1,7 @@
 {
   "source": "Cnam Grand Est",
-  "updatedAt": "2026-12-06T23:10:50.763Z",
-  "lastChangeAt": "2026-12-03T15:24:37.433Z",
+  "updatedAt": "2026-12-07T14:07:10.124Z",
+  "lastChangeAt": "2026-12-07T14:07:10.124Z",
   "windowStart": "2026-12-07",
   "windowEnd": "2027-04-25",
   "events": [
@@ -435,6 +435,43 @@
       "notes": "Thématique : Lancement Sérious game"
     },
     {
+      "id": "2026-12-09T09:00|USBA09|",
+      "date": "2026-12-09",
+      "start": "09:00",
+      "end": "12:30",
+      "code": "USBA09",
+      "title": "",
+      "type": "TPAE",
+      "exam": false,
+      "room": "Distanciel",
+      "teacher": "Mme SCOLARITÉ Surveillant.e",
+      "centre": "Centre de Nancy",
+      "category": "TPAE",
+      "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
+      "session": 7,
+      "sessions": 12,
+      "notes": "Thématique : Lancement Sérious game"
+    },
+    {
+      "id": "2026-12-09T09:00|USBA07|Fondations",
+      "date": "2026-12-09",
+      "start": "09:00",
+      "end": "12:30",
+      "code": "USBA07",
+      "title": "Fondations",
+      "type": "TPAE",
+      "exam": false,
+      "room": "Distanciel",
+      "teacher": "Mme SCOLARITÉ Surveillant.e",
+      "centre": "Centre de Nancy",
+      "category": "TPAE",
+      "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
+      "ue": "Sciences et techniques de l'ingénieur BTP 3",
+      "session": 27,
+      "sessions": 52,
+      "notes": "Thématique : Lancement Sérious game"
+    },
+    {
       "id": "2026-12-10T09:00|USR24K|Entreprenariat Intrapreneuriat",
       "date": "2026-12-10",
       "start": "09:00",
@@ -521,8 +558,8 @@
       "category": "Cours",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Sciences et techniques de l'ingénieur BTP 3",
-      "session": 27,
-      "sessions": 51,
+      "session": 28,
+      "sessions": 52,
       "notes": "Thématique : Lancement Sérious game"
     },
     {
@@ -540,8 +577,8 @@
       "category": "Cours",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Sciences et techniques de l'ingénieur BTP 3",
-      "session": 28,
-      "sessions": 51,
+      "session": 29,
+      "sessions": 52,
       "notes": "Thématique : Lancement Sérious game"
     },
     {
@@ -577,8 +614,8 @@
       "category": "Cours",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Sciences et techniques de l'ingénieur BTP 3",
-      "session": 29,
-      "sessions": 51,
+      "session": 30,
+      "sessions": 52,
       "notes": "Thématique : Lancement Sérious game"
     },
     {
@@ -596,8 +633,8 @@
       "category": "Cours",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Sciences et techniques de l'ingénieur BTP 3",
-      "session": 30,
-      "sessions": 51,
+      "session": 31,
+      "sessions": 52,
       "notes": "Thématique : Lancement Sérious game"
     },
     {
@@ -653,8 +690,8 @@
       "category": "Cours",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Sciences et techniques de l'ingénieur BTP 3",
-      "session": 31,
-      "sessions": 51,
+      "session": 32,
+      "sessions": 52,
       "notes": "Thématique : INNOVATION Restitution de l’exploration & atelier Attributs®"
     },
     {
@@ -690,8 +727,8 @@
       "category": "Contrôle continu",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Sciences et techniques de l'ingénieur BTP 3",
-      "session": 32,
-      "sessions": 51,
+      "session": 33,
+      "sessions": 52,
       "notes": "Composition en présentiel · Thématique : INNOVATION Restitution de l’exploration & atelier Attributs®"
     },
     {
@@ -1099,8 +1136,8 @@
       "category": "Cours",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Sciences et techniques de l'ingénieur BTP 3",
-      "session": 33,
-      "sessions": 51,
+      "session": 34,
+      "sessions": 52,
       "notes": "Thématique : Bilan S1"
     },
     {
@@ -1118,8 +1155,8 @@
       "category": "Cours",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Sciences et techniques de l'ingénieur BTP 3",
-      "session": 34,
-      "sessions": 51,
+      "session": 35,
+      "sessions": 52,
       "notes": "Thématique : Bilan S1"
     },
     {
@@ -1210,8 +1247,8 @@
       "category": "Cours",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Sciences et techniques de l'ingénieur BTP 3",
-      "session": 35,
-      "sessions": 51,
+      "session": 36,
+      "sessions": 52,
       "notes": "Thématique : Uniquement pour les ING74 A2"
     },
     {
@@ -1228,8 +1265,8 @@
       "centre": "Centre de Nancy",
       "category": "Cours",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
-      "session": 7,
-      "sessions": 11,
+      "session": 8,
+      "sessions": 12,
       "notes": "Thématique : Uniquement pour les ING74 A2"
     },
     {
@@ -1284,8 +1321,8 @@
       "category": "Cours",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Sciences et techniques de l'ingénieur BTP 3",
-      "session": 36,
-      "sessions": 51,
+      "session": 37,
+      "sessions": 52,
       "notes": "Thématique : Uniquement pour les ING74 A2"
     },
     {
@@ -1303,8 +1340,8 @@
       "category": "Cours",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Sciences et techniques de l'ingénieur BTP 3",
-      "session": 37,
-      "sessions": 51,
+      "session": 38,
+      "sessions": 52,
       "notes": "Thématique : Uniquement pour les ING74 A2"
     },
     {
@@ -1322,8 +1359,8 @@
       "category": "Cours",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Sciences et techniques de l'ingénieur BTP 3",
-      "session": 38,
-      "sessions": 51,
+      "session": 39,
+      "sessions": 52,
       "notes": "Thématique : Uniquement pour les ING74 A2"
     },
     {
@@ -1341,8 +1378,8 @@
       "category": "Cours",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Sciences et techniques de l'ingénieur BTP 3",
-      "session": 39,
-      "sessions": 51,
+      "session": 40,
+      "sessions": 52,
       "notes": "Thématique : Uniquement pour les ING74 A2"
     },
     {
@@ -1505,8 +1542,8 @@
       "category": "Cours",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Sciences et techniques de l'ingénieur BTP 3",
-      "session": 40,
-      "sessions": 51,
+      "session": 41,
+      "sessions": 52,
       "notes": "Thématique : IRT M2P METZ"
     },
     {
@@ -1542,8 +1579,8 @@
       "category": "Cours",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Sciences et techniques de l'ingénieur BTP 3",
-      "session": 41,
-      "sessions": 51,
+      "session": 42,
+      "sessions": 52,
       "notes": "Thématique : IRT M2P METZ"
     },
     {
@@ -1560,8 +1597,8 @@
       "centre": "Centre de Nancy",
       "category": "Cours",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
-      "session": 8,
-      "sessions": 11,
+      "session": 9,
+      "sessions": 12,
       "notes": "Thématique : IRT M2P METZ"
     },
     {
@@ -1579,8 +1616,8 @@
       "category": "Cours",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Sciences et techniques de l'ingénieur BTP 3",
-      "session": 42,
-      "sessions": 51,
+      "session": 43,
+      "sessions": 52,
       "notes": "Thématique : IRT M2P METZ"
     },
     {
@@ -1598,8 +1635,8 @@
       "category": "Rendu de projet",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Sciences et techniques de l'ingénieur BTP 3",
-      "session": 43,
-      "sessions": 51,
+      "session": 44,
+      "sessions": 52,
       "notes": "Composition en présentiel · Thématique : IRT M2P METZ"
     },
     {
@@ -1797,8 +1834,8 @@
       "category": "Examen",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Sciences et techniques de l'ingénieur BTP 3",
-      "session": 44,
-      "sessions": 51,
+      "session": 45,
+      "sessions": 52,
       "notes": "Composition en présentiel · Thématique : IRT M2P METZ"
     },
     {
@@ -1815,8 +1852,8 @@
       "centre": "Centre de Nancy",
       "category": "Cours",
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
-      "session": 9,
-      "sessions": 11,
+      "session": 10,
+      "sessions": 12,
       "notes": "Thématique : IRT M2P METZ"
     }
   ]

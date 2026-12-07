@@ -1,5 +1,40 @@
 [
   {
+    "at": "2026-12-07T14:07:10.124Z",
+    "changes": [
+      {
+        "kind": "added",
+        "after": {
+          "id": "2026-12-09T09:00|USBA09|",
+          "date": "2026-12-09",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USBA09",
+          "title": "",
+          "type": "TPAE",
+          "room": "Distanciel",
+          "teacher": "Mme SCOLARITÉ Surveillant.e",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2026-12-09T09:00|USBA07|Fondations",
+          "date": "2026-12-09",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USBA07",
+          "title": "Fondations",
+          "type": "TPAE",
+          "room": "Distanciel",
+          "teacher": "Mme SCOLARITÉ Surveillant.e",
+          "exam": false
+        }
+      }
+    ]
+  },
+  {
     "at": "2026-12-03T15:24:37.433Z",
     "changes": [
       {
