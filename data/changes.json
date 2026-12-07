@@ -1,5 +1,60 @@
 [
   {
+    "at": "2026-12-07T22:48:32.043Z",
+    "changes": [
+      {
+        "kind": "modified",
+        "before": {
+          "id": "2027-01-13T09:00|USBA10|Electricité",
+          "date": "2027-01-13",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USBA10",
+          "title": "Electricité",
+          "type": "Cours",
+          "room": "Salle 303",
+          "teacher": "M REBAA El-Hadi",
+          "exam": false
+        },
+        "after": {
+          "id": "2027-01-13T09:00|USBA10|Electricité",
+          "date": "2027-01-13",
+          "start": "09:00",
+          "end": "11:00",
+          "code": "USBA10",
+          "title": "Electricité",
+          "type": "Cours",
+          "room": "Salle 303",
+          "teacher": "M REBAA El-Hadi",
+          "exam": false
+        },
+        "fields": [
+          {
+            "field": "end",
+            "label": "Heure de fin",
+            "old": "12:30",
+            "new": "11:00"
+          }
+        ]
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-13T11:00|USBA10|Electricité",
+          "date": "2027-01-13",
+          "start": "11:00",
+          "end": "12:30",
+          "code": "USBA10",
+          "title": "Electricité",
+          "type": "Examen",
+          "room": "Salle 303",
+          "teacher": "M REBAA El-Hadi",
+          "exam": true
+        }
+      }
+    ]
+  },
+  {
     "at": "2026-12-07T22:40:47.156Z",
     "changes": [
       {
