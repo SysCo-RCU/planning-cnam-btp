@@ -1,5 +1,57 @@
 [
   {
+    "at": "2026-12-08T10:13:10.466Z",
+    "changes": [
+      {
+        "kind": "modified",
+        "before": {
+          "id": "2026-12-09T09:00|USBA10|Electricité",
+          "date": "2026-12-09",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USBA10",
+          "title": "Electricité",
+          "type": "Cours",
+          "room": "Salle 214",
+          "teacher": "M REBAA El-Hadi",
+          "exam": false
+        },
+        "after": {
+          "id": "2026-12-09T09:00|USBA10|Electricité",
+          "date": "2026-12-09",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USBA10",
+          "title": "Electricité",
+          "type": "TPAE",
+          "room": "Distanciel",
+          "teacher": "Mme SCOLARITÉ Surveillant.e",
+          "exam": false
+        },
+        "fields": [
+          {
+            "field": "room",
+            "label": "Salle",
+            "old": "Salle 214",
+            "new": "Distanciel"
+          },
+          {
+            "field": "type",
+            "label": "Type",
+            "old": "Cours",
+            "new": "TPAE"
+          },
+          {
+            "field": "teacher",
+            "label": "Enseignant",
+            "old": "M REBAA El-Hadi",
+            "new": "Mme SCOLARITÉ Surveillant.e"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "at": "2026-12-07T22:48:32.043Z",
     "changes": [
       {
