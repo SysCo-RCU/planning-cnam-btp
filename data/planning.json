@@ -1,7 +1,7 @@
 {
   "source": "Cnam Grand Est",
-  "updatedAt": "2026-12-09T10:18:05.546Z",
-  "lastChangeAt": "2026-12-09T10:18:05.546Z",
+  "updatedAt": "2026-12-09T10:27:25.644Z",
+  "lastChangeAt": "2026-12-09T10:27:25.644Z",
   "windowStart": "2026-12-07",
   "windowEnd": "2027-04-25",
   "events": [
@@ -797,7 +797,7 @@
       "title": "Fondations",
       "type": "Cours",
       "exam": false,
-      "room": "Salle 302",
+      "room": "Salle 304",
       "teacher": "M AL MAHMOUD Firas",
       "centre": "Centre de Nancy",
       "category": "Cours",

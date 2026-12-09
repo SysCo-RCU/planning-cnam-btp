@@ -1,5 +1,45 @@
 [
   {
+    "at": "2026-12-09T10:27:25.644Z",
+    "changes": [
+      {
+        "kind": "modified",
+        "before": {
+          "id": "2027-01-20T09:00|USBA07|Fondations",
+          "date": "2027-01-20",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USBA07",
+          "title": "Fondations",
+          "type": "Cours",
+          "room": "Salle 302",
+          "teacher": "M AL MAHMOUD Firas",
+          "exam": false
+        },
+        "after": {
+          "id": "2027-01-20T09:00|USBA07|Fondations",
+          "date": "2027-01-20",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USBA07",
+          "title": "Fondations",
+          "type": "Cours",
+          "room": "Salle 304",
+          "teacher": "M AL MAHMOUD Firas",
+          "exam": false
+        },
+        "fields": [
+          {
+            "field": "room",
+            "label": "Salle",
+            "old": "Salle 302",
+            "new": "Salle 304"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "at": "2026-12-09T10:18:05.546Z",
     "changes": [
       {
