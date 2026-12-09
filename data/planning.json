@@ -1,7 +1,7 @@
 {
   "source": "Cnam Grand Est",
-  "updatedAt": "2026-12-09T09:14:17.675Z",
-  "lastChangeAt": "2026-12-09T09:14:17.675Z",
+  "updatedAt": "2026-12-09T10:18:05.546Z",
+  "lastChangeAt": "2026-12-09T10:18:05.546Z",
   "windowStart": "2026-12-07",
   "windowEnd": "2027-04-25",
   "events": [
@@ -589,7 +589,7 @@
       "title": "Electricité",
       "type": "Cours",
       "exam": false,
-      "room": "Salle 14",
+      "room": "Salle 106",
       "teacher": "M REBAA El-Hadi",
       "centre": "Centre de Nancy",
       "category": "Cours",
@@ -608,7 +608,7 @@
       "title": "Acoustique",
       "type": "Cours",
       "exam": false,
-      "room": "Salle 14",
+      "room": "Salle 106",
       "teacher": "M GRIFFITHS Stéphane",
       "centre": "Centre de Nancy",
       "category": "Cours",
