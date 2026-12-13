@@ -1,9 +1,9 @@
 {
   "source": "Cnam Grand Est",
-  "updatedAt": "2026-12-11T19:47:01.340Z",
-  "lastChangeAt": "2026-12-10T08:12:54.896Z",
-  "windowStart": "2026-12-07",
-  "windowEnd": "2027-04-25",
+  "updatedAt": "2026-12-13T23:05:28.686Z",
+  "lastChangeAt": "2026-12-13T23:05:28.686Z",
+  "windowStart": "2026-12-14",
+  "windowEnd": "2027-05-02",
   "events": [
     {
       "id": "2026-11-23T09:00|USBA07|Fondations",
@@ -559,8 +559,7 @@
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Sciences et techniques de l'ingénieur BTP 3",
       "session": 27,
-      "sessions": 51,
-      "notes": "Thématique : Lancement Sérious game"
+      "sessions": 51
     },
     {
       "id": "2027-01-12T09:00|USBA10|Electricité",
@@ -578,8 +577,7 @@
       "group": "2025/2028-ALT-Nancy-ING7400A Second semestre",
       "ue": "Sciences et techniques de l'ingénieur BTP 4",
       "session": 18,
-      "sessions": 32,
-      "notes": "Thématique : Lancement Sérious game"
+      "sessions": 32
     },
     {
       "id": "2027-01-12T13:30|USBA10|Acoustique",
@@ -597,8 +595,7 @@
       "group": "2025/2028-ALT-Nancy-ING7400A Second semestre",
       "ue": "Sciences et techniques de l'ingénieur BTP 4",
       "session": 19,
-      "sessions": 32,
-      "notes": "Thématique : Lancement Sérious game"
+      "sessions": 32
     },
     {
       "id": "2027-01-13T09:00|USBA10|Electricité",
@@ -616,8 +613,7 @@
       "group": "2025/2028-ALT-Nancy-ING7400A Second semestre",
       "ue": "Sciences et techniques de l'ingénieur BTP 4",
       "session": 20,
-      "sessions": 32,
-      "notes": "Thématique : Lancement Sérious game"
+      "sessions": 32
     },
     {
       "id": "2027-01-13T11:00|USBA10|Electricité",
@@ -636,7 +632,7 @@
       "ue": "Sciences et techniques de l'ingénieur BTP 4",
       "session": 21,
       "sessions": 32,
-      "notes": "Composition en présentiel · Thématique : Lancement Sérious game"
+      "notes": "Composition en présentiel"
     },
     {
       "id": "2027-01-13T13:30|USBA10|Acoustique",
@@ -654,8 +650,7 @@
       "group": "2025/2028-ALT-Nancy-ING7400A Second semestre",
       "ue": "Sciences et techniques de l'ingénieur BTP 4",
       "session": 22,
-      "sessions": 32,
-      "notes": "Thématique : Lancement Sérious game"
+      "sessions": 32
     },
     {
       "id": "2027-01-14T09:00|USBA07|Fondations",
@@ -673,8 +668,7 @@
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Sciences et techniques de l'ingénieur BTP 3",
       "session": 28,
-      "sessions": 51,
-      "notes": "Thématique : Lancement Sérious game"
+      "sessions": 51
     },
     {
       "id": "2027-01-14T13:30|USBA12|",
@@ -691,8 +685,7 @@
       "category": "Cours mutualisé",
       "group": "2025/2028-ALT-Nancy-ING7400A Second semestre",
       "session": 22,
-      "sessions": 57,
-      "notes": "Thématique : Lancement Sérious game"
+      "sessions": 57
     },
     {
       "id": "2027-01-15T09:00|USBA07|Fondations",
@@ -710,8 +703,7 @@
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Sciences et techniques de l'ingénieur BTP 3",
       "session": 29,
-      "sessions": 51,
-      "notes": "Thématique : Lancement Sérious game"
+      "sessions": 51
     },
     {
       "id": "2027-01-18T09:00|USBA07|Voirie et réseaux divers",
@@ -729,8 +721,7 @@
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Sciences et techniques de l'ingénieur BTP 3",
       "session": 30,
-      "sessions": 51,
-      "notes": "Thématique : Lancement Sérious game"
+      "sessions": 51
     },
     {
       "id": "2027-01-19T09:00|USR24K|Innovation et Intelligence stragétique",

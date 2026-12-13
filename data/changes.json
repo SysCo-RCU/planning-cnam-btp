@@ -1,5 +1,45 @@
 [
   {
+    "at": "2026-12-13T23:05:28.686Z",
+    "changes": [
+      {
+        "kind": "modified",
+        "before": {
+          "id": "2027-01-13T11:00|USBA10|Electricité",
+          "date": "2027-01-13",
+          "start": "11:00",
+          "end": "12:30",
+          "code": "USBA10",
+          "title": "Electricité",
+          "type": "Examen",
+          "room": "Salle 303",
+          "teacher": "M REBAA El-Hadi",
+          "exam": true
+        },
+        "after": {
+          "id": "2027-01-13T11:00|USBA10|Electricité",
+          "date": "2027-01-13",
+          "start": "11:00",
+          "end": "12:30",
+          "code": "USBA10",
+          "title": "Electricité",
+          "type": "Examen",
+          "room": "Salle 303",
+          "teacher": "M REBAA El-Hadi",
+          "exam": true
+        },
+        "fields": [
+          {
+            "field": "notes",
+            "label": "Remarque",
+            "old": "Composition en présentiel · Thématique : Lancement Sérious game",
+            "new": "Composition en présentiel"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "at": "2026-12-10T08:12:54.896Z",
     "changes": [
       {
